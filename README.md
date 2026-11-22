@@ -50,11 +50,11 @@ I’m an AI enthusiast who loves to learn by teaching and has a borderline obses
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [ayda 5000 dolar kazanmak istiyorsan yorumlara yapraaaam yaz](https://www.youtube.com/watch?v=WbYUgpL0YBw)
-- [Hadi Sen Bugün Çalışma : &rpar;](https://www.youtube.com/shorts/At95x9--2Rw)
-- [Yapay yağmur &lpar;bulut tohumlama&rpar; gerçekten deprem yaratır mı?](https://www.youtube.com/shorts/3-6nqSptQiw)
-- [Allah-u Teala Senin Belanı Versin -  Tütün içmekten Ciğerim Soldu](https://www.youtube.com/shorts/sh9KhJ2KTOE)
-- [Call of Duty 2 Türkçe Dublaj | Linux](https://www.youtube.com/watch?v=E14ZZR5DLB8)
+- [Call of Duty 4 Multiplayer Linux&#39;ta | CoD4x Deneyimi](https://www.youtube.com/watch?v=q9nW8EtI21Q)
+- [basın açıklaması : ekmek 15 tl like bedava](https://www.youtube.com/shorts/89QrBPw-A7w)
+- [Biri Benide Aydınlatsın ; Private Server Gibi Private Fonlardamı var](https://www.youtube.com/shorts/Ne0Wj3eqnu8)
+- [Köyüne Dön tatil köyüne değil](https://www.youtube.com/shorts/FvkJcCBCN6A)
+- [Fortnite Linux’a Geliyor](https://www.youtube.com/watch?v=AWThhOtscS8)
 <!-- YOUTUBE:END -->
 
 <br/>
