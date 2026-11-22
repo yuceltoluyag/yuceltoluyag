@@ -23,11 +23,11 @@ I’m an AI enthusiast who loves to learn by teaching and has a borderline obses
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Arch Linux&#39;ta Call of Duty 4 Multiplayer: CoD4x ve GE-Proton Kurulumu](https://yuceltoluyag.github.io/arch-linux-call-of-duty-4-multiplayer-cod4x-ge-proton-kurulumu/)
+- [Installing Call of Duty 4 Multiplayer on Arch Linux: CoD4x and GE-Proton](https://yuceltoluyag.github.io/en/arch-linux-call-of-duty-4-multiplayer-cod4x-ge-proton-kurulumu/)
+- [Fortnite Linux&#39;a Geliyor: EAC Linux v2 Güvenlik ve Özgürlük Tartışması](https://yuceltoluyag.github.io/fortnite-linux-eac-linux-v2-guvenlik-ozgurluk/)
+- [Fortnite Is Coming to Linux: EAC Linux v2, Security, and the Freedom Debate](https://yuceltoluyag.github.io/en/fortnite-linux-eac-linux-v2-guvenlik-ozgurluk/)
 - [Arch Linux&#39;ta OpenShorts Kurulumu: Docker ve NVIDIA GPU](https://yuceltoluyag.github.io/arch-linux-openshorts-docker-nvidia-gpu-kurulumu/)
-- [Installing OpenShorts on Arch Linux with Docker and an NVIDIA GPU](https://yuceltoluyag.github.io/en/arch-linux-openshorts-docker-nvidia-gpu-kurulumu/)
-- [Redmi Note 12 Pro 5G crDroid&#39;de Telefon Başlatılıyor Ekranında Kalma Sorunu ve LSPosed Çözümü](https://yuceltoluyag.github.io/redmi-note-12-pro-crdroid-telefon-baslatiliyor-lsposed/)
-- [Redmi Note 12 Pro 5G Stuck on “Phone is starting” in crDroid: Fixing It with LSPosed](https://yuceltoluyag.github.io/en/redmi-note-12-pro-crdroid-telefon-baslatiliyor-lsposed/)
-- [crDroid&#39;de e-Devlet NFC Sorunu: MIUI İzin Kontrolünü İncelemek](https://yuceltoluyag.github.io/crdroid-e-devlet-nfc-miui-izin-sorunu/)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
