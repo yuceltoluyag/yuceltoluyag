@@ -50,11 +50,11 @@ I’m an AI enthusiast who loves to learn by teaching and has a borderline obses
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Linux&#39;ta FIFA 27 Modlama Rehberi! Mod Manager Sorununu Çözdüm](https://www.youtube.com/watch?v=R4IcQD3jFbU)
 - [Call of Duty 4 Multiplayer Linux&#39;ta | CoD4x Deneyimi](https://www.youtube.com/watch?v=q9nW8EtI21Q)
-- [basın açıklaması : ekmek 15 tl like bedava](https://www.youtube.com/shorts/89QrBPw-A7w)
-- [Biri Benide Aydınlatsın ; Private Server Gibi Private Fonlardamı var](https://www.youtube.com/shorts/Ne0Wj3eqnu8)
-- [Köyüne Dön tatil köyüne değil](https://www.youtube.com/shorts/FvkJcCBCN6A)
 - [Fortnite Linux’a Geliyor](https://www.youtube.com/watch?v=AWThhOtscS8)
+- [Call of Duty 2 Türkçe Dublaj | Linux](https://www.youtube.com/watch?v=6YRGJ75R9WA)
+- [ayda 5000 dolar kazanmak istiyorsan yorumlara yapraaaam yaz](https://www.youtube.com/watch?v=WbYUgpL0YBw)
 <!-- YOUTUBE:END -->
 
 <br/>
