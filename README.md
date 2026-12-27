@@ -23,11 +23,11 @@ I’m an AI enthusiast who loves to learn by teaching and has a borderline obses
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Linux&#39;ta Battlefield 3: Lutris, EA App, Battlelog ve PunkBuster Rehberi](https://yuceltoluyag.github.io/linux-battlefield-3-ea-app-lutris-punkbuster/)
+- [Battlefield 3 on Linux: Lutris, EA App, Battlelog, and PunkBuster Guide](https://yuceltoluyag.github.io/en/linux-battlefield-3-ea-app-lutris-punkbuster/)
+- [Arch Linux&#39;ta RPCS3 Kurulumu ve Fight Night Champion Ayarları](https://yuceltoluyag.github.io/arch-linux-rpcs3-fight-night-champion/)
+- [Installing RPCS3 on Arch Linux and Configuring Fight Night Champion](https://yuceltoluyag.github.io/en/arch-linux-rpcs3-fight-night-champion/)
 - [Arch Linux&#39;ta Call of Duty 4 Multiplayer: CoD4x ve GE-Proton Kurulumu](https://yuceltoluyag.github.io/arch-linux-call-of-duty-4-multiplayer-cod4x-ge-proton-kurulumu/)
-- [Installing Call of Duty 4 Multiplayer on Arch Linux: CoD4x and GE-Proton](https://yuceltoluyag.github.io/en/arch-linux-call-of-duty-4-multiplayer-cod4x-ge-proton-kurulumu/)
-- [Fortnite Linux&#39;a Geliyor: EAC Linux v2 Güvenlik ve Özgürlük Tartışması](https://yuceltoluyag.github.io/fortnite-linux-eac-linux-v2-guvenlik-ozgurluk/)
-- [Fortnite Is Coming to Linux: EAC Linux v2, Security, and the Freedom Debate](https://yuceltoluyag.github.io/en/fortnite-linux-eac-linux-v2-guvenlik-ozgurluk/)
-- [Arch Linux&#39;ta OpenShorts Kurulumu: Docker ve NVIDIA GPU](https://yuceltoluyag.github.io/arch-linux-openshorts-docker-nvidia-gpu-kurulumu/)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
