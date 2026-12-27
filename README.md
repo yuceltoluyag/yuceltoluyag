@@ -50,11 +50,11 @@ I’m an AI enthusiast who loves to learn by teaching and has a borderline obses
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Linux&#39;ta Battlefield 3 Rehberi: EA App, User Agent ve PunkBuster Kurulumu](https://www.youtube.com/watch?v=WkS25gPlcEc)
+- [Arch Linux&#39;ta RPCS3 Kurulumu ve Fight Night Champion Ayarları](https://www.youtube.com/watch?v=lZTR1QQkrn4)
 - [RetroArch Rehberi: Kurulum Sonrası Yapmanız Gereken İlk Ayarlar &lpar;Linux&rpar;](https://www.youtube.com/watch?v=lljU6XsHgK0)
 - [Faugus Launcher Rehberi &amp; Lutris Draması](https://www.youtube.com/watch?v=2mqorPEa1Ew)
 - [GTA IV Linux&#39;ta Nasıl Görünüyor? | FusionFix, DLSS-IV, Liberty Loadout ve Türkçe Yama](https://www.youtube.com/watch?v=PKnA8NKdXB0)
-- [Valve&#39;s Steam Client Bug on Linux?](https://www.youtube.com/shorts/E6NT-ZO6Fyo)
-- [Linux&#39;ta FIFA 27 Modlama Rehberi! Mod Manager Sorununu Çözdüm](https://www.youtube.com/watch?v=R4IcQD3jFbU)
 <!-- YOUTUBE:END -->
 
 <br/>
